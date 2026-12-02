@@ -1,0 +1,27 @@
+statement_contract_version: 2
+statements:
+- id: APMR-004
+  source_id: APMR
+  item_id: APMR--release-0.29.1
+  kind: fact
+  text: В журнале APM 0.29.1 Hermes назван стабильной целью, которую нужно указывать явно.
+  excerpt: Hermes is now a stable explicit-only target
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  scope:
+    section_title: Changed
+    url: https://github.com/microsoft/apm/blob/v0.29.1/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Сведения издателя о выпуске. Поведение не перепроверялось в текущем окружении.
+  open_questions: []

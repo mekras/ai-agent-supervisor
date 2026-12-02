@@ -1,7 +1,7 @@
 contract_version: 1
 source_id: HWD
-checked_at: '2026-11-28T06:27:20.109890+00:00'
-reviewed_at: '2026-11-28T06:27:40.083625+00:00'
+checked_at: '2026-12-02T06:13:47.972393+00:00'
+reviewed_at: '2026-12-02T06:14:15.466090+00:00'
 units:
   HWD--goal:
     fingerprint: fd2b6c93f437329c14122f1ea03a85720665d5db1e4d7566e17c85a5804e2fd8

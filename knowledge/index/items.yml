@@ -143,6 +143,146 @@ items:
   workflow_stage: indexed
   access: Публичная веб-страница; условия копирования проверяются перед публикацией
     фрагментов.
+- id: APMR--release-0.39.3
+  source_id: APMR
+  path: data/apmr/pages/release-0.39.3
+  title: APM v0.39.3
+  date_published: '2026-12-01'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.39.2
+  source_id: APMR
+  path: data/apmr/pages/release-0.39.2
+  title: APM v0.39.2
+  date_published: '2026-11-30'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.39.1
+  source_id: APMR
+  path: data/apmr/pages/release-0.39.1
+  title: APM v0.39.1
+  date_published: '2026-11-26'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.39.0
+  source_id: APMR
+  path: null
+  title: APM v0.39.0
+  date_published: '2026-11-25'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.38.1
+  source_id: APMR
+  path: null
+  title: APM v0.38.1
+  date_published: '2026-11-23'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.38.0
+  source_id: APMR
+  path: null
+  title: APM v0.38.0
+  date_published: '2026-11-22'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.37.0
+  source_id: APMR
+  path: null
+  title: APM v0.37.0
+  date_published: '2026-11-21'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.36.1
+  source_id: APMR
+  path: null
+  title: APM v0.36.1
+  date_published: '2026-11-18'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.36.0
+  source_id: APMR
+  path: null
+  title: APM v0.36.0
+  date_published: '2026-11-17'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.35.1
+  source_id: APMR
+  path: null
+  title: APM v0.35.1
+  date_published: '2026-11-11'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.35.0
+  source_id: APMR
+  path: null
+  title: APM v0.35.0
+  date_published: '2026-10-22'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.34.0
+  source_id: APMR
+  path: null
+  title: APM v0.34.0
+  date_published: '2026-10-19'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.33.0
+  source_id: APMR
+  path: null
+  title: APM v0.33.0
+  date_published: '2026-10-02'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.32.0
+  source_id: APMR
+  path: null
+  title: APM v0.32.0
+  date_published: '2026-09-25'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.31.0
+  source_id: APMR
+  path: data/apmr/pages/release-0.31.0
+  title: APM v0.31.0
+  date_published: '2026-09-15'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.30.0
+  source_id: APMR
+  path: null
+  title: APM v0.30.0
+  date_published: '2026-09-07'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.29.1
+  source_id: APMR
+  path: data/apmr/pages/release-0.29.1
+  title: APM v0.29.1
+  date_published: '2026-09-06'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.29.0
+  source_id: APMR
+  path: null
+  title: APM v0.29.0
+  date_published: '2026-08-30'
+  workflow_stage: indexed
+  access: Публичный источник GitHub.
+- id: APMR--issue-2898
+  source_id: APMR
+  path: data/apmr/pages/issue-2898
+  title: 'APM #2898: сбой при переписывании Git-адреса через insteadOf'
+  date_published: null
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--issue-2915
+  source_id: APMR
+  path: data/apmr/pages/issue-2915
+  title: 'APM #2915: сбой при переписывании Git-адреса через insteadOf'
+  date_published: null
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
 - id: ARXC--2601.20404v2
   source_id: ARXC
   path: data/arxc/pages/2601.20404v2

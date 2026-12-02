@@ -1,7 +1,7 @@
 contract_version: 1
 source_id: AENG
-checked_at: '2026-11-28T06:27:20.109890+00:00'
-reviewed_at: '2026-11-28T06:27:40.083625+00:00'
+checked_at: '2026-12-02T06:13:47.972393+00:00'
+reviewed_at: '2026-12-02T06:14:15.466090+00:00'
 units:
   AENG--building-effective-agents:
     fingerprint: 2860ec3ec48b09188d96c8922ca66fcfe126893fe2161888976a08652bd3797b

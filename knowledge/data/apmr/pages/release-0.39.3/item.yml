@@ -1,0 +1,15 @@
+id: APMR--release-0.39.3
+source_id: APMR
+title: APM v0.39.3
+url: https://github.com/microsoft/apm/releases/tag/v0.39.3
+locator: https://github.com/microsoft/apm/releases/tag/v0.39.3
+access: Публичный источник GitHub.
+status: indexed
+workflow_stage: verification_assessed
+date_published: '2026-12-01'
+changelog_url: https://github.com/microsoft/apm/blob/v0.39.3/CHANGELOG.md
+item_contract_version: 2
+path: pages/release-0.39.3
+files:
+  local:
+  - normalized.local.md

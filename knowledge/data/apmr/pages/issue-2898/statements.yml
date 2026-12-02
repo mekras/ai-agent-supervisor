@@ -1,0 +1,30 @@
+statement_contract_version: 2
+statements:
+- id: APMR-001
+  source_id: APMR
+  item_id: APMR--issue-2898
+  kind: observation
+  text: 'В сообщении #2898 автор описал ошибку «Unable to verify Git URL rewrite safety (Git URL-match
+    probe failed)» в APM 0.30.0 при загрузке приватной Git-зависимости после переписывания её адреса
+    из HTTPS в SSH через insteadOf. В тех же условиях APM 0.29.0 устанавливал зависимость.'
+  excerpt: Unable to verify Git URL rewrite safety (Git URL-match probe failed)
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  scope:
+    section_title: Describe the bug
+    url: https://github.com/microsoft/apm/issues/2898
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Наблюдение автора сообщения для описанных условий, без собственного повторного прогона или вывода
+    обо всех Git-хостах.
+  open_questions: []

@@ -1,0 +1,35 @@
+verification_contract_version: 1
+artifact: normalized.local.md
+hash:
+  algorithm: sha256
+  value: e22a59545be846b7c40f601596954878430842c5f52084c8786f1a8d75f497ab
+acquisition:
+  method: adapter_fetch
+  recorded_at: '2026-11-28'
+  locator: https://github.com/microsoft/apm/issues/2915
+  resolved_locator: https://github.com/microsoft/apm/issues/2915
+  raw_sha256: 5ffc1c007cc9c0f305f9a411d7fa26e54928305bd966744858caaf2c02d032b7
+verification:
+  method: acquisition_check
+  checked_at: '2026-11-28'
+  checked_by:
+    role: Корневой агент, самопроверка
+  scope:
+    content: fragment
+    fragment: Summary
+    metadata:
+    - locator
+  result:
+    overall: partially_verified
+    content_match: verified
+    scope_completeness: partial
+    metadata:
+      locator: verified
+      author: unverified
+      publication_date: unverified
+  evidence:
+  - Первое сообщение получено по HTTPS с GitHub. Выбранные абзацы и сведения о среде сверены с текстом
+    сообщения.
+  limitations:
+  - Наблюдение автора сообщения для описанных условий, без собственного повторного прогона или вывода
+    обо всех Git-хостах.

@@ -1,7 +1,7 @@
 contract_version: 1
 source_id: ROZN
-checked_at: '2026-11-28T06:27:20.109890+00:00'
-reviewed_at: '2026-11-28T06:27:40.083625+00:00'
+checked_at: '2026-12-02T06:13:47.972393+00:00'
+reviewed_at: '2026-12-02T06:14:15.466090+00:00'
 units:
   ROZN--identical-forms:
     fingerprint: 55e5f7d320c6ddb915124c1496870d7b102a2abdc78b5fa537b02401e28c5bbb

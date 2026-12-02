@@ -1,0 +1,80 @@
+source_id: APMR
+long_source: true
+extraction_passport:
+  format: Markdown по тегам и HTML сообщений GitHub
+  file_size_bytes: 2278313
+  content_hash_absence_reason: Хэши входных ответов и локальных фрагментов записаны в verification.yml
+    каждой обработанной единицы.
+  metadata_source: GitHub Releases, CHANGELOG.md по тегам и выбранные сообщения трекера.
+  extraction_tool: HTTPS, чтение Markdown и извлечение видимого текста HTML через Beautiful Soup
+  extraction_status: selected_units
+  limitations:
+  - Карта охватывает обработанные единицы. Остальные выпуски учтены в items.yml только для навигации.
+structure:
+  units:
+  - id: APMR--release-0.39.1
+    title: APM v0.39.1
+    order: 1
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.39.1/CHANGELOG.md
+  - id: APMR--release-0.31.0
+    title: APM v0.31.0
+    order: 2
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.31.0/CHANGELOG.md
+  - id: APMR--release-0.29.1
+    title: APM v0.29.1
+    order: 3
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.29.1/CHANGELOG.md
+  - id: APMR--issue-2898
+    title: 'APM #2898: сбой при переписывании Git-адреса через insteadOf'
+    order: 4
+    locator: https://github.com/microsoft/apm/issues/2898
+  - id: APMR--issue-2915
+    title: 'APM #2915: сбой при переписывании Git-адреса через insteadOf'
+    order: 5
+    locator: https://github.com/microsoft/apm/issues/2915
+  - id: APMR--release-0.39.3
+    title: APM v0.39.3
+    order: 6
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.39.3/CHANGELOG.md
+  - id: APMR--release-0.39.2
+    title: APM v0.39.2
+    order: 7
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.39.2/CHANGELOG.md
+coverage:
+  units:
+  - unit_id: APMR--release-0.39.1
+    status: extracted
+    statements:
+    - pages/release-0.39.1/statements.yml
+    scope: Fixed
+  - unit_id: APMR--release-0.31.0
+    status: extracted
+    statements:
+    - pages/release-0.31.0/statements.yml
+    scope: Fixed
+  - unit_id: APMR--release-0.29.1
+    status: extracted
+    statements:
+    - pages/release-0.29.1/statements.yml
+    scope: Changed
+  - unit_id: APMR--issue-2898
+    status: extracted
+    statements:
+    - pages/issue-2898/statements.yml
+    scope: Describe the bug
+  - unit_id: APMR--issue-2915
+    status: extracted
+    statements:
+    - pages/issue-2915/statements.yml
+    scope: Summary
+  - unit_id: APMR--release-0.39.3
+    status: extracted
+    statements:
+    - pages/release-0.39.3/statements.yml
+    scope: Fixed, Upgrade notes, Changed, Security
+  - unit_id: APMR--release-0.39.2
+    status: extracted
+    statements:
+    - pages/release-0.39.2/statements.yml
+    scope: Breaking changes and upgrade notes, Fixed
+updated_at: '2026-12-02'

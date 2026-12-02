@@ -1,0 +1,36 @@
+verification_contract_version: 1
+artifact: normalized.local.md
+hash:
+  algorithm: sha256
+  value: 2189af937fd055716e49083705549e448ce538edac16e29f0008c208ddb99a50
+acquisition:
+  method: adapter_fetch
+  recorded_at: '2026-12-02'
+  locator: https://raw.githubusercontent.com/microsoft/apm/v0.39.3/CHANGELOG.md
+  resolved_locator: https://raw.githubusercontent.com/microsoft/apm/v0.39.3/CHANGELOG.md
+  raw_sha256: 2c0f2b5cc256ebd91a395757a3b89652a55575d242f59e531f63d3df7c9faec8
+verification:
+  method: acquisition_check
+  checked_at: '2026-12-02'
+  checked_by:
+    role: Корневой агент, самопроверка
+  scope:
+    content: fragment
+    fragment: Раздел 0.39.3
+    metadata:
+    - locator
+    - publication_date
+  result:
+    overall: partially_verified
+    content_match: verified
+    scope_completeness: partial
+    metadata:
+      locator: verified
+      author: unverified
+      publication_date: verified
+  evidence:
+  - 'https://raw.githubusercontent.com/microsoft/apm/v0.39.3/CHANGELOG.md: раздел 0.39.3 получен по HTTPS.
+    Дата публикации сверена по https://github.com/microsoft/apm/releases/tag/v0.39.3.'
+  limitations:
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение APM в окружении этого
+    проекта не проверялось.

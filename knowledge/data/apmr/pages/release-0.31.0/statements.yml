@@ -1,0 +1,29 @@
+statement_contract_version: 2
+statements:
+- id: APMR-003
+  source_id: APMR
+  item_id: APMR--release-0.31.0
+  kind: fact
+  text: 'В APM 0.31.0 опубликовано исправление сбоя установки приватных Git-зависимостей при переписывании
+    HTTPS-адреса на SSH. Проверка HTTP-заголовка больше не применяется к SSH-адресу. Правка #2906
+    связана с проблемой #2898.'
+  excerpt: Private Git dependencies rewritten from HTTPS to SSH no longer fail
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v0.31.0/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Сведения издателя о выпуске. Поведение не перепроверялось в текущем окружении.
+  open_questions: []

@@ -1,0 +1,181 @@
+statement_contract_version: 2
+statements:
+- id: APMR-008
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  kind: fact
+  text: Если API коммитов недоступен или ограничивает частоту запросов, APM 0.39.3 получает коммит через
+    git ls-remote на том же хосте. Если оба способа не сработали, установка останавливается без записи
+    зависимости без коммита. Поведение Artifactory не изменилось.
+  excerpt: instead of locking
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v0.39.3/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id001
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение APM в окружении этого
+    проекта не проверялось.
+  open_questions: []
+- id: APMR-009
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  kind: fact
+  text: APM 0.39.3 отклоняет файл настройки хуков по символической ссылке при установке, удалении и очистке
+    проекта с корнем в домашнем каталоге. Глобальный режим допускает собственные ссылки и отклоняет ссылки
+    другого пользователя.
+  excerpt: home-rooted project
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Upgrade notes
+    url: https://github.com/microsoft/apm/blob/v0.39.3/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+  open_questions: []
+- id: APMR-010
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  kind: fact
+  text: 'В APM 0.39.3 политика unmanaged_files: deny учитывает создаваемые установкой настройки MCP и
+    хуков, кроме .claude/settings.local.json. Эти пути можно включить в список исключений.'
+  excerpt: 'unmanaged_files: deny'
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Upgrade notes
+    url: https://github.com/microsoft/apm/blob/v0.39.3/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+  open_questions: []
+- id: APMR-011
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  kind: fact
+  text: В APM 0.39.3 источники каталога типа github учитывают subdir. Команда apm update переносит запись,
+    которую APM 0.39.2 создал для корня каталога.
+  excerpt: migrates a v0.39.2
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Upgrade notes
+    url: https://github.com/microsoft/apm/blob/v0.39.3/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+  open_questions: []
+- id: APMR-012
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  kind: fact
+  text: Вне CI в APM 0.39.3 первая установка с --frozen после обычной установки использует ускоренный
+    путь после проверки. Ссылки каждого репозитория запрашиваются не больше одного раза за запуск.
+  excerpt: verified fast path
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Changed
+    url: https://github.com/microsoft/apm/blob/v0.39.3/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+  open_questions: []
+- id: APMR-013
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  kind: fact
+  text: В APM 0.39.3 учётные данные Git ограничены настроенным хостом. Переадресация на другой хост останавливает
+    запрос, а достигнутый предел запросов GitHub не приводит к отправке учётных данных.
+  excerpt: scoped to the configured host
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Security
+    url: https://github.com/microsoft/apm/blob/v0.39.3/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+  open_questions: []
+- id: APMR-014
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  kind: fact
+  text: APM 0.39.3 развёртывает только команды хуков, обращающиеся к файлам внутри пакета и не использующие
+    подстановки команд оболочки.
+  excerpt: stay inside the package
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v0.39.3/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+  open_questions: []

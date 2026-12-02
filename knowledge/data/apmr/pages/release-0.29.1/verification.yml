@@ -1,0 +1,34 @@
+verification_contract_version: 1
+artifact: normalized.local.md
+hash:
+  algorithm: sha256
+  value: 3c69c43486b767b66e4ae4ab1683ddea1a7dba68e01851786ded9cc3017b0a48
+acquisition:
+  method: adapter_fetch
+  recorded_at: '2026-11-28'
+  locator: https://raw.githubusercontent.com/microsoft/apm/v0.29.1/CHANGELOG.md
+  resolved_locator: https://raw.githubusercontent.com/microsoft/apm/v0.29.1/CHANGELOG.md
+  raw_sha256: 28269350bfab8954afedb3fe40f29a88c437008b8154d6891b008ac5f0c2b4b9
+verification:
+  method: acquisition_check
+  checked_at: '2026-11-28'
+  checked_by:
+    role: Корневой агент, самопроверка
+  scope:
+    content: fragment
+    fragment: Changed
+    metadata:
+    - locator
+  result:
+    overall: partially_verified
+    content_match: verified
+    scope_completeness: partial
+    metadata:
+      locator: verified
+      author: unverified
+      publication_date: unverified
+  evidence:
+  - Фрагмент получен по HTTPS из CHANGELOG.md тега v0.29.1. Номер версии и публикация сверены по GitHub
+    Releases.
+  limitations:
+  - Сведения издателя о выпуске. Поведение не перепроверялось в текущем окружении.

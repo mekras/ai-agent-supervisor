@@ -1,0 +1,108 @@
+contract_version: 1
+source_id: APMR
+checked_at: '2026-12-02T06:13:47.972393+00:00'
+reviewed_at: '2026-12-02T06:14:15.466090+00:00'
+units:
+  APMR--issue-2898:
+    fingerprint: fa74fdff09bc1077235ab9ff045d1fadff033a53c0fd342b699a52fbba1de204
+  APMR--issue-2915:
+    fingerprint: c19601d10acb17c8698327bf9fe7f0e5a1c722f74438b8ed9feaa00166bcdc4a
+  APMR--release-0.29.0:
+    fingerprint: 3bde79d36eb7089ca30202cd6c13eaca06dc760998d3ecdee0c246e4b63477bf
+  APMR--release-0.29.1:
+    fingerprint: 18c6543f787904bc248a7e6cecffd57354abd3c828de876bacebaebd4b794fc9
+  APMR--release-0.30.0:
+    fingerprint: df0ef0c4bee98fa0d55e4fd9a5976dd70b4d98d036a3cd2d8eb26f83c0cb38b8
+  APMR--release-0.31.0:
+    fingerprint: 1ab5f966cde6f9491cc93a4bbd7602c10bb8911c69e3b52379dd02c6288c584c
+  APMR--release-0.32.0:
+    fingerprint: 97984b8ade517188c79c71e2583db69eae8ecd18b041391ec33efad001143d49
+  APMR--release-0.33.0:
+    fingerprint: c31ba1f8bef4ee1eeaf3715524f22b0c5605cda4d4469235dd981ca85b4d2032
+  APMR--release-0.34.0:
+    fingerprint: e751c28aaa5618ff8999ae0171797f061f6772b0df384fc6dc02f22c17524608
+  APMR--release-0.35.0:
+    fingerprint: e034e0e83b20a31fea375e5a66efd67809c2cc02a43bff41c008574e869e1ff3
+  APMR--release-0.35.1:
+    fingerprint: 2af1cfba42f7ab4d9efa19c2a4a1f78ffa4285b212df32f38a117d71f48161da
+  APMR--release-0.36.0:
+    fingerprint: 2b2d51a8233613c42978c4eebbb0b1f6961545c139d4c635bfcfc5120d0bfc9c
+  APMR--release-0.36.1:
+    fingerprint: 10c24d20bda6e648b17885f3fb256af90d27bcf3bea29f71509247a68b174ad9
+  APMR--release-0.37.0:
+    fingerprint: 70565f14ed40fece850b571564abc6a2cf381b822297edd4cf5566401e1b2fdb
+  APMR--release-0.38.0:
+    fingerprint: 9ff6172d1bb1cb3b1c4ca3264b1dc1e8ed613d7beeb62d4175a1afe3d96bcbba
+  APMR--release-0.38.1:
+    fingerprint: 00791408a9e36e9f2404028ec3275fda182cd29d14d2d66f5d8c3f13fc90811c
+  APMR--release-0.39.0:
+    fingerprint: 896f25cb61d6bf018c88aa38024d8d0dbe0868326bcf25c53b0f75966802350c
+  APMR--release-0.39.1:
+    fingerprint: 7e2f6cc109e7ce875c1428f4ae156fb1782af47fd85611093fe4e8b0418dc3e2
+  APMR--release-0.39.2:
+    fingerprint: 50394e054cebf35f854adf808e79bf634db9756f1bbbf9081e4c0a8916a2c53b
+  APMR--release-0.39.3:
+    fingerprint: ccbbad3d64b755d0bcac1ac4a2ab3d35b43c4d2ef1fd9b7498df1ad027f9aaa5
+observation:
+  scope: stable-releases-since-0.29.0-and-selected-issues-v1
+  units:
+    APMR--release-0.39.1:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.39.1
+      fingerprint: bcdd41cd0a70aeda63051aaa60308ad162c9ff5c92b9d4344fee1a189562c714
+    APMR--release-0.39.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.39.0
+      fingerprint: c96b3a3595352db05e01eb003309ac01347d409c7c90846c329c79cc8f7fdb75
+    APMR--release-0.38.1:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.38.1
+      fingerprint: 59c9056e9f2a81abf9c6c13aaa4e8c50f20359b245c11bbf465461e43bc229c5
+    APMR--release-0.38.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.38.0
+      fingerprint: 85b2f8e07a7912df396bee2848abac6e6c0fd1241e68b3153f920f33aa01126b
+    APMR--release-0.37.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.37.0
+      fingerprint: 8af1fd87d61cb8ee1631c447ebfc47bbab14cc52acb001c64f16e111fa354552
+    APMR--release-0.36.1:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.36.1
+      fingerprint: f7a1cbb02a4a4d54a6ef79b0df6af99ec86d165bbd2a38d7a4d6424b33675831
+    APMR--release-0.36.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.36.0
+      fingerprint: cfee06bacb853a68870324b74324f62b8b26d8c8d0f305fe72f677b532d124b5
+    APMR--release-0.35.1:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.35.1
+      fingerprint: 0c40372d13aba0b8934da7b8f310d09127a6f30ea4b2d6dbd03307aea0417be9
+    APMR--release-0.35.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.35.0
+      fingerprint: 2eda41d1f2850c4451ed365042e4330810e27bf2b03ccd6833d02163ec6efbca
+    APMR--release-0.34.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.34.0
+      fingerprint: 10938cee035a4cd2212de6e5649635b94885609f7fb526792382ff35963d9a39
+    APMR--release-0.33.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.33.0
+      fingerprint: 4e0b58c72a46ee4739bc802b0d475abbe1f217d361a416072b539d0a6c83f728
+    APMR--release-0.32.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.32.0
+      fingerprint: 7eeefa7d995d6f22c66b92c68a66467e682156c574c33306dc4a35fb5c2ef949
+    APMR--release-0.31.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.31.0
+      fingerprint: 3da04c02071382e3e53eb3c16a388bc620ca21d2607cce1c64f5c1787a5de2d2
+    APMR--release-0.30.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.30.0
+      fingerprint: 7018f560423f300fa4e05541ec724f8a3d5a93c476a292db3d30bba561218611
+    APMR--release-0.29.1:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.29.1
+      fingerprint: d66b308f3eaa09f535c4401d8afa1566cbe52203714366b85ad6609536c27b74
+    APMR--release-0.29.0:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.29.0
+      fingerprint: 49ec32f83e7653c2d3897db914b734a893a13cddeac4bd1e89bb58c3aba8beed
+    APMR--issue-2898:
+      locator: https://github.com/microsoft/apm/issues/2898
+      fingerprint: d94e6b2eaa37c55149a97d6079e78813136f1a9c908020314bb62265cd814ca7
+    APMR--issue-2915:
+      locator: https://github.com/microsoft/apm/issues/2915
+      fingerprint: b3c30ed7a48ce54bc25c131cc073c779367ec6c0188e0458598d6de1c3a9e2df
+    APMR--release-0.39.3:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.39.3
+      fingerprint: 2189af937fd055716e49083705549e448ce538edac16e29f0008c208ddb99a50
+    APMR--release-0.39.2:
+      locator: https://github.com/microsoft/apm/releases/tag/v0.39.2
+      fingerprint: b6031358a39ca0d6495071641c260f122ab195c643449a69617522b2680590c4

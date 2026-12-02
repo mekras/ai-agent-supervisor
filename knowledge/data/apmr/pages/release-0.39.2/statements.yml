@@ -1,0 +1,54 @@
+statement_contract_version: 2
+statements:
+- id: APMR-006
+  source_id: APMR
+  item_id: APMR--release-0.39.2
+  kind: fact
+  text: APM 0.37.0–0.39.1 отвергает файл блокировки, переписанный APM 0.39.2. Компоненты CI и автоматического
+    обновления, которые читают этот файл, нужно обновить до его перезаписи.
+  excerpt: move CI and update-bot
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Breaking changes and upgrade notes
+    url: https://github.com/microsoft/apm/blob/v0.39.2/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id001
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение APM в окружении этого
+    проекта не проверялось.
+  open_questions: []
+- id: APMR-007
+  source_id: APMR
+  item_id: APMR--release-0.39.2
+  kind: fact
+  text: APM 0.39.2 предупреждает о файле блокировки от более новой версии APM, если формат поддерживается,
+    сохраняет неизвестные поля и в чистой рабочей копии устанавливает записанные в нём цели.
+  excerpt: keeps unknown fields
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v0.39.2/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+  open_questions: []

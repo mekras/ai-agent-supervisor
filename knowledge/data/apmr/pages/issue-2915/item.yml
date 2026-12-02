@@ -1,0 +1,15 @@
+id: APMR--issue-2915
+source_id: APMR
+title: 'APM #2915: сбой при переписывании Git-адреса через insteadOf'
+url: https://github.com/microsoft/apm/issues/2915
+locator: https://github.com/microsoft/apm/issues/2915
+access: Публичный источник GitHub.
+status: indexed
+workflow_stage: verification_assessed
+related_urls:
+- https://github.com/microsoft/apm/pull/2906
+- https://github.com/microsoft/apm/releases/tag/v0.31.0
+item_contract_version: 2
+files:
+  local:
+  - normalized.local.md

@@ -1,0 +1,63 @@
+id: APMR
+slug: apmr
+title: 'Microsoft APM: история выпусков и известных проблем'
+status: approved
+priority: normal
+carrier_type: repository
+source_kind: changelog
+long_source: true
+adapter: agent
+agent_route:
+  mode: agent
+  instructions: Проверяй страницы GitHub Releases до границы 0.29.0. Индексируй опубликованные стабильные
+    теги и даты выпуска. Для относящихся к проекту изменений сверяй заметки к выпуску и раздел CHANGELOG.md
+    по тегу. Ветка main служит для поиска, а Unreleased не подтверждает выпуск. Точечно сверяй связанные
+    сообщения трекера и запросы на слияние. Не обходи весь трекер или репозиторий. При полном проходе
+    оставляй свидетельство по договору agent-index-evidence.
+  write_scope:
+  - knowledge/data/apmr/
+  allowed_operations:
+  - index
+  - fetch
+  - verify
+storage_strategy: index_only
+processing_scope: selected_fragments
+retrieval_mode: on_demand
+copy_policy: local_only
+allowed_use: Краткие собственные формулировки и нужные проверяемые выдержки со ссылкой на конкретный
+  выпуск или сообщение трекера. Полные снимки только локально.
+requires_access_check: true
+url: https://github.com/microsoft/apm
+locator: https://github.com/microsoft/apm/releases
+public_reference: https://github.com/microsoft/apm/releases
+license_or_terms: 'Репозиторий: Apache-2.0 (LICENSE). Для сообщений трекера не предполагается разрешение
+  массовой копии. См. knowledge/source-attribution.md.'
+access:
+  default: Публичные страницы GitHub и raw.githubusercontent.com. Доступ к выбранным страницам проверен
+    без авторизации.
+reliability: official
+stability: mutable
+refresh_policy: Обновлять индекс при проходе корпуса. Перед рекомендацией обновить CLI или применить
+  обход сверять конкретный выпуск и текущий статус относящейся к диагнозу проблемы.
+retrieved_at: '2026-11-28'
+last_checked_at: '2026-11-28'
+scope:
+  includes:
+  - Опубликованные стабильные выпуски начиная с 0.29.0. Более ранние версии — по предметному запросу.
+  - Изменения установки, обновления, файла блокировки, аудита, сборки пакетов и поддерживаемых целей.
+  - Сообщения трекера и связанные правки, которые устанавливают условия конкретной проблемы или подтверждают
+    её исправление.
+  excludes:
+  - Черновики и предварительные выпуски как свидетельство поставленного поведения.
+  - Полная копия репозитория, трекера или журнала изменений.
+known_limitations:
+- Журнал в основной ветке может отставать от опубликованных тегов.
+- Сообщение о проблеме подтверждает наблюдение автора в указанных условиях. Слияние правки не подтверждает
+  выпуск. Заметки к выпуску не заменяют проверку в среде проекта.
+provenance:
+  origin: external_material
+  locator: https://github.com/microsoft/apm
+admission:
+  decision:
+    ref: .ai-dev-team/source-admission-apm-releases-2026-11-28.yml
+    sha256: ac855115bf0894615ad4d2efc968903c95fce3a287be61ff4d5af51b3c38895a

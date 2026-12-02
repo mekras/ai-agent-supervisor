@@ -340,6 +340,338 @@ statements:
   temporal_status: null
   corroboration: null
   limitations: null
+- id: APMR-008
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  path: knowledge/data/apmr/pages/release-0.39.3/statements.yml
+  status: null
+  kind: fact
+  text: Если API коммитов недоступен или ограничивает частоту запросов, APM 0.39.3
+    получает коммит через git ls-remote на том же хосте. Если оба способа не сработали,
+    установка останавливается без записи зависимости без коммита. Поведение Artifactory
+    не изменилось.
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id001
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-009
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  path: knowledge/data/apmr/pages/release-0.39.3/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.39.3 отклоняет файл настройки хуков по символической ссылке при установке,
+    удалении и очистке проекта с корнем в домашнем каталоге. Глобальный режим допускает
+    собственные ссылки и отклоняет ссылки другого пользователя.
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+- id: APMR-010
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  path: knowledge/data/apmr/pages/release-0.39.3/statements.yml
+  status: null
+  kind: fact
+  text: 'В APM 0.39.3 политика unmanaged_files: deny учитывает создаваемые установкой
+    настройки MCP и хуков, кроме .claude/settings.local.json. Эти пути можно включить
+    в список исключений.'
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+- id: APMR-011
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  path: knowledge/data/apmr/pages/release-0.39.3/statements.yml
+  status: null
+  kind: fact
+  text: В APM 0.39.3 источники каталога типа github учитывают subdir. Команда apm
+    update переносит запись, которую APM 0.39.2 создал для корня каталога.
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+- id: APMR-012
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  path: knowledge/data/apmr/pages/release-0.39.3/statements.yml
+  status: null
+  kind: fact
+  text: Вне CI в APM 0.39.3 первая установка с --frozen после обычной установки использует
+    ускоренный путь после проверки. Ссылки каждого репозитория запрашиваются не больше
+    одного раза за запуск.
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+- id: APMR-013
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  path: knowledge/data/apmr/pages/release-0.39.3/statements.yml
+  status: null
+  kind: fact
+  text: В APM 0.39.3 учётные данные Git ограничены настроенным хостом. Переадресация
+    на другой хост останавливает запрос, а достигнутый предел запросов GitHub не приводит
+    к отправке учётных данных.
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+- id: APMR-014
+  source_id: APMR
+  item_id: APMR--release-0.39.3
+  path: knowledge/data/apmr/pages/release-0.39.3/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.39.3 развёртывает только команды хуков, обращающиеся к файлам внутри
+    пакета и не использующие подстановки команд оболочки.
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id001
+- id: APMR-006
+  source_id: APMR
+  item_id: APMR--release-0.39.2
+  path: knowledge/data/apmr/pages/release-0.39.2/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.37.0–0.39.1 отвергает файл блокировки, переписанный APM 0.39.2. Компоненты
+    CI и автоматического обновления, которые читают этот файл, нужно обновить до его
+    перезаписи.
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id002
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-007
+  source_id: APMR
+  item_id: APMR--release-0.39.2
+  path: knowledge/data/apmr/pages/release-0.39.2/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.39.2 предупреждает о файле блокировки от более новой версии APM, если
+    формат поддерживается, сохраняет неизвестные поля и в чистой рабочей копии устанавливает
+    записанные в нём цели.
+  artifact: normalized.local.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+- id: APMR-005
+  source_id: APMR
+  item_id: APMR--release-0.39.1
+  path: knowledge/data/apmr/pages/release-0.39.1/statements.yml
+  status: null
+  kind: fact
+  text: В APM 0.39.1 исправлены ссылки агента на соседний навык, развёрнутый той же
+    установкой. Ссылка ведёт к развёрнутому навыку вместо каталога apm_modules, который
+    исключён из Git.
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Сведения издателя о выпуске. Поведение не перепроверялось в текущем окружении.
+- id: APMR-003
+  source_id: APMR
+  item_id: APMR--release-0.31.0
+  path: knowledge/data/apmr/pages/release-0.31.0/statements.yml
+  status: null
+  kind: fact
+  text: 'В APM 0.31.0 опубликовано исправление сбоя установки приватных Git-зависимостей
+    при переписывании HTTPS-адреса на SSH. Проверка HTTP-заголовка больше не применяется
+    к SSH-адресу. Правка #2906 связана с проблемой #2898.'
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Сведения издателя о выпуске. Поведение не перепроверялось в текущем окружении.
+- id: APMR-004
+  source_id: APMR
+  item_id: APMR--release-0.29.1
+  path: knowledge/data/apmr/pages/release-0.29.1/statements.yml
+  status: null
+  kind: fact
+  text: В журнале APM 0.29.1 Hermes назван стабильной целью, которую нужно указывать
+    явно.
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Сведения издателя о выпуске. Поведение не перепроверялось в текущем окружении.
+- id: APMR-001
+  source_id: APMR
+  item_id: APMR--issue-2898
+  path: knowledge/data/apmr/pages/issue-2898/statements.yml
+  status: null
+  kind: observation
+  text: 'В сообщении #2898 автор описал ошибку «Unable to verify Git URL rewrite safety
+    (Git URL-match probe failed)» в APM 0.30.0 при загрузке приватной Git-зависимости
+    после переписывания её адреса из HTTPS в SSH через insteadOf. В тех же условиях
+    APM 0.29.0 устанавливал зависимость.'
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Наблюдение автора сообщения для описанных условий, без собственного повторного
+    прогона или вывода обо всех Git-хостах.
+- id: APMR-002
+  source_id: APMR
+  item_id: APMR--issue-2915
+  path: knowledge/data/apmr/pages/issue-2915/statements.yml
+  status: null
+  kind: observation
+  text: 'В сообщении #2915 автор наблюдал ошибку проверки GitLab-зависимости на APM
+    0.29.1 и 0.30.0, когда правило insteadOf переписывало HTTPS-адрес в SSH-адрес
+    вида git@host:path. Ошибка не воспроизводилась на 0.29.0.'
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Наблюдение автора сообщения для описанных условий, без собственного повторного
+    прогона или вывода обо всех Git-хостах.
 - id: ARXC-001
   source_id: ARXC
   item_id: ARXC--2601.20404v2

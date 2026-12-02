@@ -1,0 +1,28 @@
+statement_contract_version: 2
+statements:
+- id: APMR-005
+  source_id: APMR
+  item_id: APMR--release-0.39.1
+  kind: fact
+  text: В APM 0.39.1 исправлены ссылки агента на соседний навык, развёрнутый той же установкой. Ссылка
+    ведёт к развёрнутому навыку вместо каталога apm_modules, который исключён из Git.
+  excerpt: a sibling skill the same install deploys
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v0.39.1/CHANGELOG.md
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Сведения издателя о выпуске. Поведение не перепроверялось в текущем окружении.
+  open_questions: []

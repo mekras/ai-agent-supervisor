@@ -17,7 +17,7 @@ source_units:
 indexes:
   sources: catalog.yml
   items: index/items.yml
-workflow_stages: [indexed, needs_fetch, fetched, needs_transcript, raw_transcribed, normalized, statements_extracted, source_checked, blocked, rejected]
+workflow_stages: [indexed, needs_fetch, fetched, needs_transcript, raw_transcribed, normalized, statements_extracted, source_checked, verification_assessed, blocked, rejected]
 sensitive_data_policy:
   rules:
     - "Не добавлять в Git токены, cookies, сессии, пароли и закрытые ссылки."

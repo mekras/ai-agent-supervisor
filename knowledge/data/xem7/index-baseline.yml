@@ -1,7 +1,7 @@
 contract_version: 1
 source_id: XEM7
-checked_at: '2026-11-28T06:27:20.109890+00:00'
-reviewed_at: '2026-11-28T06:27:40.083625+00:00'
+checked_at: '2026-12-02T06:13:47.972393+00:00'
+reviewed_at: '2026-12-02T06:14:15.466090+00:00'
 units:
   XEM7--article:
     fingerprint: d0717ab3eb08e6105f3e5027fde56ad25724bbcf426fd88ceb341a0ce430c4f9

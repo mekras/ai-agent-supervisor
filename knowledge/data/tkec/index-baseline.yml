@@ -1,7 +1,7 @@
 contract_version: 1
 source_id: TKEC
-checked_at: '2026-11-28T06:27:20.109890+00:00'
-reviewed_at: '2026-11-28T06:27:40.083625+00:00'
+checked_at: '2026-12-02T06:13:47.972393+00:00'
+reviewed_at: '2026-12-02T06:14:15.466090+00:00'
 units:
   TKEC--fact-proposer:
     fingerprint: 7e581c5ac258b3a722aa1198ceb94d84513c99c1ecf0a717c7aff7ba6c30d036

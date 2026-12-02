@@ -1,0 +1,35 @@
+verification_contract_version: 1
+artifact: normalized.local.md
+hash:
+  algorithm: sha256
+  value: 460208cf54848e508e4ddd7349817b88e901e44144471df03a6dfe94d4eb1897
+acquisition:
+  method: adapter_fetch
+  recorded_at: '2026-11-28'
+  locator: https://github.com/microsoft/apm/issues/2898
+  resolved_locator: https://github.com/microsoft/apm/issues/2898
+  raw_sha256: 9bd2573686550e0447a211a132d3ec809292e99df9452ecae1fd58d04b30fdbc
+verification:
+  method: acquisition_check
+  checked_at: '2026-11-28'
+  checked_by:
+    role: Корневой агент, самопроверка
+  scope:
+    content: fragment
+    fragment: Describe the bug
+    metadata:
+    - locator
+  result:
+    overall: partially_verified
+    content_match: verified
+    scope_completeness: partial
+    metadata:
+      locator: verified
+      author: unverified
+      publication_date: unverified
+  evidence:
+  - Первое сообщение получено по HTTPS с GitHub. Абзацы, версия и текст ошибки сверены с сообщением.
+    Пробелы в тексте ошибки приведены к одной строке.
+  limitations:
+  - Наблюдение автора сообщения для описанных условий, без собственного повторного прогона или вывода
+    обо всех Git-хостах.

@@ -1,0 +1,30 @@
+statement_contract_version: 2
+statements:
+- id: APMR-002
+  source_id: APMR
+  item_id: APMR--issue-2915
+  kind: observation
+  text: 'В сообщении #2915 автор наблюдал ошибку проверки GitLab-зависимости на APM 0.29.1 и 0.30.0,
+    когда правило insteadOf переписывало HTTPS-адрес в SSH-адрес вида git@host:path. Ошибка не воспроизводилась
+    на 0.29.0.'
+  excerpt: On 0.29.1 and 0.30.0
+  artifact: normalized.local.md
+  checked_at: '2026-11-28'
+  scope:
+    section_title: Summary
+    url: https://github.com/microsoft/apm/issues/2915
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Наблюдение автора сообщения для описанных условий, без собственного повторного прогона или вывода
+    обо всех Git-хостах.
+  open_questions: []
