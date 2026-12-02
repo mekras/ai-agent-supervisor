@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from urllib.parse import unquote
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,6 +37,12 @@ def check_package_documentation(release: str) -> None:
     bash = shutil.which("bash")
     if bash is None:
         raise AssertionError("Для проверки сборки документации требуется bash")
+    guides_dir = "Документация/Руководства/01 Установка и обновление"
+    setup_dir = "Документация/Руководства/02 Начальная настройка"
+    guide_paths = {
+        f"{guides_dir}/{name}.md"
+        for name in ("Claude Code", "Codex", "Hermes Agent")
+    } | {"Документация/Возможности/Настройка проекта для агентной разработки.md", f"{setup_dir}/Личный помощник.md"}
     with tempfile.TemporaryDirectory() as temporary:
         root = Path(temporary)
         previous = root / "previous"
@@ -49,11 +56,18 @@ def check_package_documentation(release: str) -> None:
         )
         for base in (ROOT, candidate):
             readme = read(base / "README.md")
-            targets = re.findall(r"\]\((docs/[^)#]+)(?:#[^)]*)?\)", readme)
-            assert {"docs/hermes.md", "docs/concept.md", "docs/intro.webp"} <= set(targets)
+            targets = {
+                unquote(target)
+                for target in re.findall(r"\]\(((?:docs|Документация)/[^)#]+)(?:#[^)]*)?\)", readme)
+            }
+            assert {"docs/intro.webp", *guide_paths} <= targets
+            hermes_guide = read(base / guides_dir / "Hermes Agent.md")
+            for anchor in ("", "#обновите-коллекцию"):
+                assert f"](../../../docs/hermes.md{anchor})" in hermes_guide
+            targets.update({"docs/hermes.md", "Документация/01 Концепция.md"})
             for target in targets:
                 path = base / target
-                assert path.is_file(), f"Недоступна ссылка README: {path}"
+                assert path.is_file(), f"Недоступен файл для выпуска: {path}"
                 assert path.stat().st_size, f"Пустой документ: {path}"
             assert (base / "docs/../README.md").is_file()
         for target in targets:

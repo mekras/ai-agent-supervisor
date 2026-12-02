@@ -46,7 +46,7 @@ setup:
       - published-skill-collection
       - required-verification-build-release-tooling
     specification_paths:
-      - docs/concept.md
+      - Документация/01 Концепция.md
       - docs/requirements/**
       - docs/decisions/**
       - docs/evaluation-protocol.md
@@ -132,12 +132,12 @@ setup:
     - name: профиль проекта
       status: сделано
       basis: Подтверждённая публикуемая коллекция навыков для разработчика и сопровождающего.
-      evidence: Профиль сверён с docs/concept.md, apm.yml, исходным деревом .apm/skills и README.md. Публикация
+      evidence: Профиль сверён с Документация/01 Концепция.md, apm.yml, исходным деревом .apm/skills и README.md. Публикация
         через APM, цели claude, codex и hermes. Зависимость ai-dev-team остаётся зависимостью разработки.
       limitations: []
     - name: концепция проекта
       status: сделано
-      basis: Действующая концепция docs/concept.md и решение DR-0008.
+      basis: Действующая концепция Документация/01 Концепция.md и решение DR-0008.
       evidence: 'По ait-docs-concept перечитана вся концепция: проблема трудоёмкого сопровождения правил,
         цель освободить внимание человека, способ через переносимую коллекцию, ожидаемый итог и управление
         сложностью связаны. Замена реализации навыков сохраняет замысел. Прямой указатель AGENTS.md ведёт

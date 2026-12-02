@@ -1074,6 +1074,16 @@
             "docs/requirements/REQ-0053.md"
           ],
           "basis_explanation": "Ожидаемое поведение задано принятым требованием REQ-0053. Учебный случай не подтверждает модельное исполнение."
+        },
+        {
+          "id": "ai-audit-agent-rules-result-startup-recommendation",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0045.md",
+            "docs/requirements/REQ-0020.md"
+          ],
+          "basis_explanation": "REQ-0045 задаёт проверку выбора и возврат необоснованной рекомендации на исследование. REQ-0020 требует учитывать постоянную стоимость инструкций и сохранять обязательное поведение."
         }
       ]
     },

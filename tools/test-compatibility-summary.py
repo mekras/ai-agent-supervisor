@@ -267,6 +267,21 @@ def main() -> int:
         assert result.returncode == 0
         assert readme_path.read_text(encoding="utf-8") == prefix + empty + suffix
 
+        for markers, expected_status in (("", 0), (MODULE["START_MARKER"] + "\n", 2)):
+            readme_path.write_text(prefix + markers + suffix, encoding="utf-8")
+            before = readme_path.read_bytes()
+            for mode in ("--check", "--write"):
+                result = run_cli(mode, "--registry", str(registry_path), "--readme", str(readme_path))
+                assert result.returncode == expected_status
+                assert readme_path.read_bytes() == before
+
+        readme_path.write_text(prefix + suffix, encoding="utf-8")
+        new_data["schema_version"] = 0
+        registry_path.write_text(yaml.safe_dump(new_data, allow_unicode=True), encoding="utf-8")
+        result = run_cli("--check", "--registry", str(registry_path), "--readme", str(readme_path))
+        assert result.returncode == 2
+        assert "schema_version" in result.stderr
+
     print("Реестр и сводка поддержки проверены.")
     return 0
 

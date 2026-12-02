@@ -24,12 +24,18 @@ def main() -> None:
         (candidate / "apm.yml").write_text(
             yaml.safe_dump(manifest, sort_keys=False, allow_unicode=True), encoding="utf-8"
         )
-        (candidate / "docs").mkdir()
         for path in (
             "README.md", "CHANGELOG.md", "LICENSE",
-            "docs/hermes.md", "docs/concept.md", "docs/intro.webp",
+            "docs/hermes.md", "docs/intro.webp", "Документация/01 Концепция.md",
+            "Документация/Руководства/01 Установка и обновление/Claude Code.md",
+            "Документация/Руководства/01 Установка и обновление/Codex.md",
+            "Документация/Руководства/01 Установка и обновление/Hermes Agent.md",
+            "Документация/Возможности/Настройка проекта для агентной разработки.md",
+            "Документация/Руководства/02 Начальная настройка/Личный помощник.md",
         ):
-            shutil.copy2(ROOT / path, candidate / path)
+            destination = candidate / path
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(ROOT / path, destination)
 
         for target in manifest["target"]:
             consumer = workspace / target

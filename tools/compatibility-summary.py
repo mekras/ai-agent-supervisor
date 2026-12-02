@@ -228,6 +228,9 @@ def main() -> int:
     try:
         data = load_registry(args.registry)
         readme = args.readme.read_text(encoding="utf-8")
+        if START_MARKER not in readme and END_MARKER not in readme:
+            print("Реестр поддержки проверен. Сводка в README не размечена.")
+            return 0
         expected = replace_block(readme, render_summary(data))
     except (OSError, ValueError) as exc:
         print(f"Ошибка сводки поддержки: {exc}", file=sys.stderr)

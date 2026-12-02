@@ -52,7 +52,8 @@ jobs:
           manifest_version=$(awk '/^version:/ {print $2; exit}' apm.yml)
           test "$manifest_version" = "$RELEASE_VERSION"
           grep -Fq "## [$RELEASE_VERSION]" CHANGELOG.md
-          for installation_guide in README.md docs/hermes.md; do
+          guides_dir="Документация/Руководства/01 Установка и обновление"
+          for installation_guide in "$guides_dir/Claude Code.md" "$guides_dir/Codex.md" docs/hermes.md; do
             guide_versions=$(grep -oE 'ai-agent-supervisor@mekras#[0-9]+\.[0-9]+\.[0-9]+' "$installation_guide" | sort -u)
             test "$guide_versions" = "ai-agent-supervisor@mekras#$RELEASE_VERSION"
             guide_apm_version=$(sed -nE 's/.*APM.*не ниже ([0-9]+\.[0-9]+\.[0-9]+).*/\1/p' "$installation_guide" | head -n 1)
@@ -87,8 +88,17 @@ jobs:
           mkdir -p "$candidate_dir"
           cp -a .apm "$candidate_dir/.apm"
           cp README.md CHANGELOG.md LICENSE "$candidate_dir/"
-          mkdir -p "$candidate_dir/docs"
-          cp docs/hermes.md docs/concept.md docs/intro.webp "$candidate_dir/docs/"
+          mkdir -p "$candidate_dir/docs" "$candidate_dir/Документация"
+          cp docs/hermes.md docs/intro.webp "$candidate_dir/docs/"
+          cp "Документация/01 Концепция.md" "$candidate_dir/Документация/"
+          guides_dir="Документация/Руководства/01 Установка и обновление"
+          mkdir -p "$candidate_dir/$guides_dir"
+          cp "$guides_dir/Claude Code.md" "$guides_dir/Codex.md" "$guides_dir/Hermes Agent.md" "$candidate_dir/$guides_dir/"
+          setup_dir="Документация/Руководства/02 Начальная настройка"
+          mkdir -p "$candidate_dir/$setup_dir"
+          cp "$setup_dir/Личный помощник.md" "$candidate_dir/$setup_dir/"
+          mkdir -p "$candidate_dir/Документация/Возможности"
+          cp "Документация/Возможности/Настройка проекта для агентной разработки.md" "$candidate_dir/Документация/Возможности/"
           cp "$package_dir/apm.yml" "$candidate_dir/apm.yml"
           python3 tools/sync-marketplace-manifest.py \
             --source apm.yml \

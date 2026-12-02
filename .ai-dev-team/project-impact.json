@@ -27,7 +27,7 @@
       "semantic_type": "концепция проекта",
       "authority": "canonical",
       "representations": [
-        {"path": "docs/concept.md", "role": "canonical"},
+        {"path": "Документация/01 Концепция.md", "role": "canonical"},
         {"path": "docs/intro.webp", "role": "supporting"},
         {"path": "README.md", "role": "navigation"}
       ],
@@ -40,7 +40,7 @@
       "semantic_type": "рабочие модели пользователей, их целей и потребностей",
       "authority": "supporting",
       "representations": [
-        {"path": "docs/Персонажи/**", "role": "supporting"}
+        {"path": "Документация/Персонажи/**", "role": "supporting"}
       ],
       "checks": ["ait-ux-design", "ait-writing"]
     },
@@ -193,7 +193,10 @@
       "kind": "test",
       "semantic_type": "сценарии, входные примеры, ожидаемые результаты и сохранённые свидетельства, требующие сверки с утверждёнными критериями",
       "authority": "supporting",
-      "paths": ["evals/**"],
+      "representations": [
+        {"path": "evals/**", "role": "supporting"},
+        {"path": ".apm/skills/*/evals/*.json", "role": "verification"}
+      ],
       "checks": ["ai-work-result-evaluation"]
     },
     {
@@ -213,11 +216,16 @@
     },
     {
       "id": "getting-started",
-      "title": "Руководство подключения и настройки Hermes",
+      "title": "Руководства по установке, настройке и обновлению коллекции",
       "kind": "documentation",
-      "semantic_type": "пользовательское руководство установки и настройки Hermes с областью изменений",
+      "semantic_type": "пользовательские руководства по установке, настройке и обновлению коллекции для поддерживаемых сред",
       "authority": "derived",
       "representations": [
+        {"path": "Документация/Руководства/01 Установка и обновление/Claude Code.md", "role": "supporting"},
+        {"path": "Документация/Руководства/01 Установка и обновление/Codex.md", "role": "supporting"},
+        {"path": "Документация/Руководства/01 Установка и обновление/Hermes Agent.md", "role": "supporting"},
+        {"path": "Документация/Возможности/Настройка проекта для агентной разработки.md", "role": "supporting"},
+        {"path": "Документация/Руководства/02 Начальная настройка/Личный помощник.md", "role": "supporting"},
         {
           "path": "docs/hermes.md",
           "role": "supporting"
@@ -270,6 +278,18 @@
   ],
   "edges": [
     {
+      "from": "personas", "to": "requirements", "relation": "informs",
+      "facets": ["structure"],
+      "rationale": "При переносе описания Ольги нужно проверить ссылку на него в REQ-0041.",
+      "basis": false
+    },
+    {
+      "from": "personas", "to": "evaluation-materials", "relation": "informs",
+      "facets": ["structure"],
+      "rationale": "При переносе описания Ольги нужно проверить ссылку на него в сценарии подключения Hermes.",
+      "basis": false
+    },
+    {
       "from": "verification", "to": "maintenance-guide", "relation": "documents",
       "facets": ["semantic", "interface", "structure", "operation", "quality"],
       "rationale": "Руководство описывает команды и условия проверок и выпуска исходного репозитория.",
@@ -314,9 +334,25 @@
       "from": "concept",
       "to": "requirements",
       "relation": "constrains",
-      "facets": ["semantic", "interface"],
-      "rationale": "Требования к коллекции не должны противоречить её назначению и определяют границу публичного продукта.",
+      "facets": ["semantic", "interface", "structure"],
+      "rationale": "Требования к коллекции не должны противоречить её назначению и определяют границу публичного продукта. При переносе концепции нужно проверить ссылки в требованиях.",
       "basis": true
+    },
+    {
+      "from": "concept",
+      "to": "decisions",
+      "relation": "informs",
+      "facets": ["structure"],
+      "rationale": "При переносе концепции нужно проверить ссылки на неё в DR-0008 и DR-0010.",
+      "basis": false
+    },
+    {
+      "from": "concept",
+      "to": "configuration",
+      "relation": "informs",
+      "facets": ["structure"],
+      "rationale": "Путь к концепции указан в корневых инструкциях агента и в перечне входов спецификации.",
+      "basis": false
     },
     {
       "from": "hypotheses",
@@ -512,6 +548,12 @@
         "documentation"
       ],
       "rationale": "Изменения процедуры навыков требуют сверки руководства, которое их описывает.",
+      "basis": false
+    },
+    {
+      "from": "getting-started", "to": "evaluation-materials", "relation": "informs",
+      "facets": ["structure"],
+      "rationale": "Сценарий читателя проверяет переходы из README к установке и начальной настройке личного помощника Hermes.",
       "basis": false
     },
     {
