@@ -4,13 +4,15 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPTS = ROOT / ".apm/skills/ai-setup-subagents/scripts"
+SKILL = ROOT / ".apm/skills/ai-setup-subagents"
+SCRIPTS = SKILL / "scripts"
 RUNNER = SCRIPTS / "run-execution-class"
 ROLE = SCRIPTS / "run-subagent-role"
 
@@ -25,7 +27,7 @@ def invoke(script: Path, *args: str, cwd: Path, expected: int = 0, task: str = "
     return completed
 
 
-def fixture(root: Path) -> Path:
+def fixture(root: Path, *, execution_class: str = "review", target: str = "fixture") -> Path:
     adapter = root / "adapter.py"
     adapter.write_text(
         f"#!{sys.executable}\n"
@@ -41,8 +43,8 @@ def fixture(root: Path) -> Path:
     adapter.chmod(0o755)
     config = root / "policy.toml"
     config.write_text(
-        "[execution_classes.review]\nwrites = false\n"
-        "[targets.fixture.execution_classes.review]\n"
+        f"[execution_classes.{execution_class}]\nwrites = false\n"
+        f"[targets.{target}.execution_classes.{execution_class}]\n"
         "model = 'fixture-model'\neffort = 'low'\nsandbox = 'read-only'\n"
         f"adapter = [{json.dumps(str(adapter))}]\n"
         "[roles.review]\nmodel = 'fixture-model'\neffort = 'low'\nsandbox = 'read-only'\n"
@@ -50,6 +52,63 @@ def fixture(root: Path) -> Path:
         encoding="utf-8",
     )
     return config
+
+
+def check_documented_launches(root: Path) -> None:
+    subprocess.run(["git", "init", "-q", str(root)], check=True)
+    execution_class = "cheap_readonly_research"
+    fixture(root, execution_class=execution_class, target="codex").rename(root / "subagents.local.toml")
+    (root / "input.md").write_text("Данные тестового запуска.\n", encoding="utf-8")
+    (root / "tools").mkdir()
+    launcher = root / "tools/run-execution-class"
+    launcher.symlink_to(RUNNER)
+
+    protected = ".local/protected runs"
+    with (root / ".git/info/exclude").open("a", encoding="utf-8") as exclude:
+        exclude.write(f"\n/{protected}/\n")
+    tracked = subprocess.check_output(["git", "ls-files", "--", protected], cwd=root)
+    assert not tracked
+    subprocess.run(["git", "check-ignore", "-q", "--", f"{protected}/probe/run.json"], cwd=root, check=True)
+
+    examples = {
+        "worker-policy-procedure.md": ("--git-storage", "--storage-verified"),
+        "hermes-codex-route.md": ("--git-storage", "--storage-verified"),
+        "routing-patterns.md": ("--git-storage",),
+    }
+    for filename, flags in examples.items():
+        source = (SKILL / "references" / filename).read_text(encoding="utf-8")
+        blocks = re.findall(r"^```(?:sh|bash)\n(.*?)^```$", source, re.MULTILINE | re.DOTALL)
+        commands = [block for block in blocks if "printf" in block and (
+            '"$launcher"' in block or "tools/run-execution-class " in block
+        )]
+        assert len(commands) == 1, (filename, commands)
+        for flag in flags:
+            git_storage = flag == "--git-storage"
+            run_dir = root / (".local/automatic runs" if git_storage else protected)
+            completed = subprocess.run(
+                ["bash", "--noprofile", "--norc"], cwd=root, input=commands[0], text=True,
+                capture_output=True, timeout=15,
+                env={
+                    **os.environ,
+                    "PYTHONDONTWRITEBYTECODE": "1",
+                    "task": "Проверь ответ.",
+                    "launcher": str(launcher),
+                    "execution_class": execution_class,
+                    "target": "codex",
+                    "input_file": "input.md",
+                    "obligation_id": "fixture-obligation",
+                    "run_dir": str(run_dir),
+                    "storage_flag": flag,
+                },
+            )
+            assert completed.returncode == 0, (filename, flag, completed.stderr, completed.stdout)
+            record = json.loads(completed.stdout)
+            record_path = Path(record["record_path"])
+            assert record_path.exists() and record_path.parent.parent == run_dir.resolve(), record
+            assert (record_path.parent / ".gitignore").exists() == git_storage, (filename, flag)
+            for path in (record_path, Path(record["journal"]), Path(record["result_path"])):
+                assert path.is_file(), (filename, flag, path)
+                subprocess.run(["git", "check-ignore", "-q", "--", str(path)], cwd=root, check=True)
 
 
 def launch(root: Path, config: Path, *, script=RUNNER, extra=(), expected=0) -> dict:
@@ -76,6 +135,9 @@ def finish(root: Path, record: dict, *, script=RUNNER, extra=(), expected=0):
 
 
 def main() -> int:
+    with tempfile.TemporaryDirectory() as temporary:
+        check_documented_launches(Path(temporary))
+
     with tempfile.TemporaryDirectory() as temporary:
         root = Path(temporary)
         config = fixture(root)
@@ -234,7 +296,7 @@ def main() -> int:
         finish(root, wrong, expected=2)
         finish(root, protected)
         assert not path.parent.exists() and old.exists() and outside.exists()
-    print("Временное хранение, приёмка, исключение Git и безопасная очистка проверены.")
+    print("Примеры запуска, временное хранение, приёмка, исключение Git и безопасная очистка проверены.")
     return 0
 
 
