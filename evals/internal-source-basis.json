@@ -6123,6 +6123,16 @@
           "finding_claims": []
         },
         {
+          "id": "ai-human-communication-result-narrow-follow-up-with-source",
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0052.md"
+          ],
+          "required_claims": [],
+          "finding_claims": [],
+          "basis_explanation": "REQ-0039 связывает ответ с вопросом читателя и требует сохранять ограничения вывода и его основания. REQ-0052.3 требует проверять фактический текст в доступном читателю контексте."
+        },
+        {
           "id": "ai-human-communication-result-unknown-human-role",
           "requirement_basis": [
             "docs/requirements/REQ-0039.md",
@@ -6754,6 +6764,15 @@
             "docs/requirements/REQ-0042.md"
           ],
           "basis_explanation": "Уточнение пользователя отменяет обязательный общий вывод по всем проектам. Критерии 2 и 7 REQ-0042.2 сохраняют обоснованные предложения и сравнение источников. Самостоятельные решения не требуют единой закономерности. Модельное исполнение не подтверждено."
+        },
+        {
+          "id": "ai-solution-discovery-result-useful-detail",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0042.md"
+          ],
+          "basis_explanation": "Критерии 1 и 2 REQ-0042.2: наличие аналога не мешает рекомендовать применимую деталь. Дубли и находки без достаточных оснований для переноса не выдаются за рекомендации."
         }
       ]
     }
