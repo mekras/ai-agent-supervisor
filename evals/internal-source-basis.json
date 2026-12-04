@@ -2144,6 +2144,16 @@
       ],
       "cases": [
         {
+          "id": "ai-setup-project-result-connect-skill-failure-analysis",
+          "requirement_basis": [
+            "docs/requirements/REQ-0056.md",
+            "docs/requirements/REQ-0051.md"
+          ],
+          "required_claims": [],
+          "finding_claims": [],
+          "basis_explanation": "REQ-0056 задаёт запуск разбора без отдельного запроса. REQ-0051 задаёт доступность правила в контексте проекта без дублирования."
+        },
+        {
           "id": "ai-setup-project-result-delegate-by-steps",
           "required_claims": [
             "ASKL-003",
@@ -3903,6 +3913,17 @@
         }
       ],
       "cases": [
+        {
+          "id": "ai-skill-development-result-investigate-skill-failure-before-edit",
+          "requirement_basis": [
+            "docs/requirements/REQ-0056.md",
+            "docs/requirements/REQ-0029.md",
+            "docs/requirements/REQ-0030.md"
+          ],
+          "required_claims": [],
+          "finding_claims": [],
+          "basis_explanation": "REQ-0056 задаёт разбор до выбора исправления. REQ-0029 и REQ-0030 задают проверку получения правила и обоснование причины сбоя."
+        },
         {
           "id": "ai-skill-development-result-maintained-skill-missing-tests",
           "required_claims": [
