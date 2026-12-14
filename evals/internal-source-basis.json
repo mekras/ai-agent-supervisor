@@ -6397,6 +6397,36 @@
           "basis_explanation": "Проверка понятности запроса на исправление и повторного объяснения. Читатель понимает проблему, место и последствия правки. Повторное объяснение учитывает предыдущие уточнения. Результат сценария не подтверждает эффект в реальных сессиях."
         },
         {
+          "id": "ai-human-communication-result-clarify-next-step",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0052.md"
+          ],
+          "basis_explanation": "Проверка понятности следующего шага и ответа в пределах конкретного замечания. Читатель знает, что уже установлено, что нужно прислать и кто завершит сверку."
+        },
+        {
+          "id": "ai-human-communication-result-first-reconciliation",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0027.md"
+          ],
+          "basis_explanation": "Проверка первого ответа по нескольким препятствиям: запрошенные данные сохранены, решение или условие продолжения связано с каждой проблемой, пределы согласования понятны."
+        },
+        {
+          "id": "ai-human-communication-result-partial-booking",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0027.md"
+          ],
+          "basis_explanation": "Проверка того, понятны ли пределы разрешения, источник недостающего сведения и решение после его получения при частичной готовности списка."
+        },
+        {
           "id": "ai-human-communication-result-handoff-text-form",
           "required_claims": [],
           "finding_claims": [],
