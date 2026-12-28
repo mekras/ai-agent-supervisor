@@ -48,6 +48,7 @@ setup:
     specification_paths:
       - Документация/01 Концепция.md
       - docs/requirements/**
+      - Документация/Возможности/*/Требования/REQ-*.md
       - docs/decisions/**
       - docs/evaluation-protocol.md
     specification_selection: >-

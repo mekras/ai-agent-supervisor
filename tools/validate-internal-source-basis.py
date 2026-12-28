@@ -95,6 +95,14 @@ def source_claims(
     return claims
 
 
+def is_requirement_path(path: Path) -> bool:
+    if path.parent == Path("docs/requirements"):
+        return True
+    return re.fullmatch(
+        r"Документация/Возможности/[^/]+/Требования/REQ-[0-9]{4}\.md", path.as_posix()
+    ) is not None
+
+
 def validate_case_links(
     skill_name: str,
     value: dict[str, Any],
@@ -131,7 +139,7 @@ def validate_case_links(
                     continue
                 relative = Path(requirement)
                 if (relative.is_absolute() or ".." in relative.parts
-                        or relative.parent != Path("docs/requirements")
+                        or not is_requirement_path(relative)
                         or not (ROOT / relative).is_file()):
                     errors.append(f"{label}: требование недоступно: {requirement}")
                     requirements_valid = False

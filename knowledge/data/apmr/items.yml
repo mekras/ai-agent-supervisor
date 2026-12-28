@@ -1,4 +1,100 @@
 items:
+- id: APMR--release-1.0.0
+  source_id: APMR
+  title: APM v1.0.0
+  url: https://github.com/microsoft/apm/releases/tag/v1.0.0
+  locator: https://github.com/microsoft/apm/releases/tag/v1.0.0
+  access: Публичный источник GitHub.
+  status: indexed
+  workflow_stage: verification_assessed
+  date_published: '2026-12-18'
+  changelog_url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  item_contract_version: 2
+  path: pages/release-1.0.0
+- id: APMR--release-0.42.0
+  source_id: APMR
+  title: APM v0.42.0
+  url: https://github.com/microsoft/apm/releases/tag/v0.42.0
+  locator: https://github.com/microsoft/apm/releases/tag/v0.42.0
+  access: Публичный источник GitHub.
+  status: indexed
+  workflow_stage: verification_assessed
+  date_published: '2026-12-15'
+  changelog_url: https://github.com/microsoft/apm/blob/v0.42.0/CHANGELOG.md
+  item_contract_version: 2
+  path: pages/release-0.42.0
+- id: APMR--release-0.41.0
+  source_id: APMR
+  title: APM v0.41.0
+  url: https://github.com/microsoft/apm/releases/tag/v0.41.0
+  locator: https://github.com/microsoft/apm/releases/tag/v0.41.0
+  access: Публичный источник GitHub.
+  status: indexed
+  workflow_stage: verification_assessed
+  date_published: '2026-12-15'
+  changelog_url: https://github.com/microsoft/apm/blob/v0.41.0/CHANGELOG.md
+  item_contract_version: 2
+  path: pages/release-0.41.0
+- id: APMR--release-0.40.3
+  source_id: APMR
+  title: APM v0.40.3
+  url: https://github.com/microsoft/apm/releases/tag/v0.40.3
+  locator: https://github.com/microsoft/apm/releases/tag/v0.40.3
+  access: Публичный источник GitHub.
+  status: indexed
+  workflow_stage: verification_assessed
+  date_published: '2026-12-14'
+  changelog_url: https://github.com/microsoft/apm/blob/v0.40.3/CHANGELOG.md
+  item_contract_version: 2
+  path: pages/release-0.40.3
+- id: APMR--release-0.40.2
+  source_id: APMR
+  title: APM v0.40.2
+  url: https://github.com/microsoft/apm/releases/tag/v0.40.2
+  locator: https://github.com/microsoft/apm/releases/tag/v0.40.2
+  access: Публичный источник GitHub.
+  status: indexed
+  workflow_stage: verification_assessed
+  date_published: '2026-12-13'
+  changelog_url: https://github.com/microsoft/apm/blob/v0.40.2/CHANGELOG.md
+  item_contract_version: 2
+  path: pages/release-0.40.2
+- id: APMR--release-0.40.1
+  source_id: APMR
+  title: APM v0.40.1
+  url: https://github.com/microsoft/apm/releases/tag/v0.40.1
+  locator: https://github.com/microsoft/apm/releases/tag/v0.40.1
+  access: Публичный источник GitHub.
+  status: indexed
+  workflow_stage: verification_assessed
+  date_published: '2026-12-10'
+  changelog_url: https://github.com/microsoft/apm/blob/v0.40.1/CHANGELOG.md
+  item_contract_version: 2
+  path: pages/release-0.40.1
+- id: APMR--release-0.40.0
+  source_id: APMR
+  title: APM v0.40.0
+  url: https://github.com/microsoft/apm/releases/tag/v0.40.0
+  locator: https://github.com/microsoft/apm/releases/tag/v0.40.0
+  access: Публичный источник GitHub.
+  status: indexed
+  workflow_stage: verification_assessed
+  date_published: '2026-12-08'
+  changelog_url: https://github.com/microsoft/apm/blob/v0.40.0/CHANGELOG.md
+  item_contract_version: 2
+  path: pages/release-0.40.0
+- id: APMR--release-0.39.4
+  source_id: APMR
+  title: APM v0.39.4
+  url: https://github.com/microsoft/apm/releases/tag/v0.39.4
+  locator: https://github.com/microsoft/apm/releases/tag/v0.39.4
+  access: Публичный источник GitHub.
+  status: indexed
+  workflow_stage: verification_assessed
+  date_published: '2026-12-02'
+  changelog_url: https://github.com/microsoft/apm/blob/v0.39.4/CHANGELOG.md
+  item_contract_version: 2
+  path: pages/release-0.39.4
 - id: APMR--release-0.39.3
   source_id: APMR
   title: APM v0.39.3

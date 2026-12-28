@@ -1,0 +1,65 @@
+statement_contract_version: 2
+statements:
+- id: APMR-030
+  source_id: APMR
+  item_id: APMR--release-0.42.0
+  kind: fact
+  text: APM 0.42.0. Сценарии pre-update и pre-install запускаются только после одобрения обновления.
+  excerpt: only after you approve
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v0.42.0/CHANGELOG.md
+  processing_status: &id001
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id002
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение APM в окружении этого проекта не проверялось.
+  open_questions: &id003 []
+- id: APMR-031
+  source_id: APMR
+  item_id: APMR--release-0.42.0
+  kind: fact
+  text: 'APM 0.42.0. При смене targets: исправлено удаление локальной зависимости внутри каталога среды.'
+  excerpt: local dependency that lives
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v0.42.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-032
+  source_id: APMR
+  item_id: APMR--release-0.42.0
+  kind: fact
+  text: APM 0.42.0. Для apm outdated, apm deps list и apm update доступен версионированный отчёт в формате JSON.
+  excerpt: one versioned JSON
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Added
+    url: https://github.com/microsoft/apm/blob/v0.42.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003

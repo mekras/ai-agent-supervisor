@@ -2,9 +2,8 @@ source_id: APMR
 long_source: true
 extraction_passport:
   format: Markdown по тегам и HTML сообщений GitHub
-  file_size_bytes: 2278313
-  content_hash_absence_reason: Хэши входных ответов и локальных фрагментов записаны в verification.yml
-    каждой обработанной единицы.
+  file_size_bytes: 5108515
+  content_hash_absence_reason: Хэши входных ответов и локальных фрагментов записаны в verification.yml каждой обработанной единицы.
   metadata_source: GitHub Releases, CHANGELOG.md по тегам и выбранные сообщения трекера.
   extraction_tool: HTTPS, чтение Markdown и извлечение видимого текста HTML через Beautiful Soup
   extraction_status: selected_units
@@ -40,6 +39,38 @@ structure:
     title: APM v0.39.2
     order: 7
     locator: https://raw.githubusercontent.com/microsoft/apm/v0.39.2/CHANGELOG.md
+  - id: APMR--release-1.0.0
+    title: APM v1.0.0
+    order: 8
+    locator: https://raw.githubusercontent.com/microsoft/apm/v1.0.0/CHANGELOG.md
+  - id: APMR--release-0.42.0
+    title: APM v0.42.0
+    order: 9
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.42.0/CHANGELOG.md
+  - id: APMR--release-0.41.0
+    title: APM v0.41.0
+    order: 10
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.41.0/CHANGELOG.md
+  - id: APMR--release-0.40.3
+    title: APM v0.40.3
+    order: 11
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.40.3/CHANGELOG.md
+  - id: APMR--release-0.40.2
+    title: APM v0.40.2
+    order: 12
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.40.2/CHANGELOG.md
+  - id: APMR--release-0.40.1
+    title: APM v0.40.1
+    order: 13
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.40.1/CHANGELOG.md
+  - id: APMR--release-0.40.0
+    title: APM v0.40.0
+    order: 14
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.40.0/CHANGELOG.md
+  - id: APMR--release-0.39.4
+    title: APM v0.39.4
+    order: 15
+    locator: https://raw.githubusercontent.com/microsoft/apm/v0.39.4/CHANGELOG.md
 coverage:
   units:
   - unit_id: APMR--release-0.39.1
@@ -77,4 +108,44 @@ coverage:
     statements:
     - pages/release-0.39.2/statements.yml
     scope: Breaking changes and upgrade notes, Fixed
+  - unit_id: APMR--release-0.39.4
+    status: extracted
+    statements:
+    - pages/release-0.39.4/statements.yml
+    scope: Fixed, Highlights
+  - unit_id: APMR--release-0.40.0
+    status: extracted
+    statements:
+    - pages/release-0.40.0/statements.yml
+    scope: Breaking changes and upgrade notes, Fixed
+  - unit_id: APMR--release-0.40.1
+    status: extracted
+    statements:
+    - pages/release-0.40.1/statements.yml
+    scope: Breaking changes and upgrade notes, Fixed
+  - unit_id: APMR--release-0.40.2
+    status: extracted
+    statements:
+    - pages/release-0.40.2/statements.yml
+    scope: Upgrade notes
+  - unit_id: APMR--release-0.40.3
+    status: extracted
+    statements:
+    - pages/release-0.40.3/statements.yml
+    scope: Fixed, Security, Deprecated
+  - unit_id: APMR--release-0.41.0
+    status: extracted
+    statements:
+    - pages/release-0.41.0/statements.yml
+    scope: Deprecated, Fixed
+  - unit_id: APMR--release-0.42.0
+    status: extracted
+    statements:
+    - pages/release-0.42.0/statements.yml
+    scope: Fixed, Added
+  - unit_id: APMR--release-1.0.0
+    status: extracted
+    statements:
+    - pages/release-1.0.0/statements.yml
+    scope: Deprecated, Added, Changed, Fixed, Breaking changes
 updated_at: '2026-12-02'

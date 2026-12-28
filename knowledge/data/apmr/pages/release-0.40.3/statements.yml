@@ -1,0 +1,84 @@
+statement_contract_version: 2
+statements:
+- id: APMR-023
+  source_id: APMR
+  item_id: APMR--release-0.40.3
+  kind: fact
+  text: APM 0.40.3. Предварительный просмотр apm update --dry-run больше не запускает сценарии pre-update и pre-install.
+  excerpt: a dry run now runs none
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v0.40.3/CHANGELOG.md
+  processing_status: &id001
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id002
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение APM в окружении этого проекта не проверялось.
+  open_questions: &id003 []
+- id: APMR-024
+  source_id: APMR
+  item_id: APMR--release-0.40.3
+  kind: fact
+  text: APM 0.40.3. При одобрении хуков APM показывает все команды с маскировкой и путь к файлу. В версиях до 0.40.2 включительно пользователь мог видеть только первую команду.
+  excerpt: could show only the first
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Security
+    url: https://github.com/microsoft/apm/blob/v0.40.3/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-025
+  source_id: APMR
+  item_id: APMR--release-0.40.3
+  kind: fact
+  text: APM 0.40.3. Разработчики сообщили, что в версиях 0.8.2–0.40.2 при настройке прокси реестра с нестандартным портом его учётные данные могли попасть на стандартный порт того же узла.
+  excerpt: same host
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Security
+    url: https://github.com/microsoft/apm/blob/v0.40.3/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-026
+  source_id: APMR
+  item_id: APMR--release-0.40.3
+  kind: fact
+  text: APM 0.40.3. В версии 0.40.3 файлы *.context.md и *.memory.md работают с предупреждением. В журнале объявлен план прекратить поддержку в 0.41.0.
+  excerpt: context files are deprecated
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Deprecated
+    url: https://github.com/microsoft/apm/blob/v0.40.3/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003

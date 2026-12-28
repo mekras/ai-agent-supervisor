@@ -1,0 +1,160 @@
+statement_contract_version: 2
+statements:
+- id: APMR-033
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  kind: fact
+  text: 'APM 1.0.0. Удаление ключа target: перенесено на версию 2.0.0 или более позднюю и не состоится раньше 17 февраля 2027 года.'
+  excerpt: not v0.43.0
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Deprecated
+    url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  processing_status: &id001
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id002
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение APM в окружении этого проекта не проверялось.
+  open_questions: &id003 []
+- id: APMR-034
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  kind: fact
+  text: APM 1.0.0. В рабочей копии Git явная цель --target за пределами командного набора развёртывается как личная и не попадает в apm.lock.yaml даже при --frozen и в CI.
+  excerpt: personal harness that never
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Added
+    url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-035
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  kind: fact
+  text: 'APM 1.0.0. При отсутствии targets: в рабочей копии Git APM определяет командный набор по файлу блокировки и отслеживаемым каталогам сред.'
+  excerpt: infers the team from
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Added
+    url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-036
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  kind: fact
+  text: APM 1.0.0. APM поддерживает *.context.md и *.memory.md как справочные файлы со ссылками из инструкций. Установка и компиляция больше не выдают предупреждение о них.
+  excerpt: are supported reference files
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Changed
+    url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-037
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  kind: fact
+  text: APM 1.0.0. Проверка apm audit --ci завершается ошибкой при расхождении хэшей прежнего представления и реестра развёртывания в файле блокировки.
+  excerpt: legacy hash mirror
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Fixed
+    url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-038
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  kind: fact
+  text: APM 1.0.0. Проверка актуальности создаваемого APM содержимого AGENTS.md в apm audit --ci и apm compile --check не распространяется на рукописный AGENTS.md.
+  excerpt: hand-written
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Added
+    url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-039
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  kind: fact
+  text: APM 1.0.0. Удалена цель agents для --target и apm config set target. Для каталога .agents/skills/ предусмотрена цель agent-skills.
+  excerpt: --target agents` and `apm config
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Breaking changes
+    url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003
+- id: APMR-040
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  kind: fact
+  text: APM 1.0.0. При обновлении и предварительном просмотре APM перечисляет изменения состава навыков, агентов, инструкций, запросов, хуков и серверов MCP по каждой обновляемой зависимости.
+  excerpt: each updated dependency adds
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  scope:
+    section_title: Added
+    url: https://github.com/microsoft/apm/blob/v1.0.0/CHANGELOG.md
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+  open_questions: *id003

@@ -1,0 +1,15 @@
+id: APMR--release-0.41.0
+source_id: APMR
+title: APM v0.41.0
+url: https://github.com/microsoft/apm/releases/tag/v0.41.0
+locator: https://github.com/microsoft/apm/releases/tag/v0.41.0
+access: Публичный источник GitHub.
+status: indexed
+workflow_stage: verification_assessed
+date_published: '2026-12-15'
+changelog_url: https://github.com/microsoft/apm/blob/v0.41.0/CHANGELOG.md
+item_contract_version: 2
+path: pages/release-0.41.0
+files:
+  local:
+  - normalized.local.md

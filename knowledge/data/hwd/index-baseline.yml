@@ -1,7 +1,7 @@
 contract_version: 1
 source_id: HWD
-checked_at: '2026-12-02T06:13:47.972393+00:00'
-reviewed_at: '2026-12-02T06:14:15.466090+00:00'
+checked_at: '2026-12-19T09:31:06.473867+00:00'
+reviewed_at: '2026-12-19T09:31:16.543330+00:00'
 units:
   HWD--goal:
     fingerprint: fd2b6c93f437329c14122f1ea03a85720665d5db1e4d7566e17c85a5804e2fd8
@@ -11,8 +11,8 @@ observation:
   scope: registered-unit-response-v1
   units:
     HWD--goal:
-      locator: https://github.com/mekras/hwd/blob/master/src/pages/theory/goal.rst
       fingerprint: 9337bf5aa76a46bcb36a651406186b748e92ed7def2e2d8ff86fca479f6abba7
+      locator: https://github.com/mekras/hwd/blob/master/src/pages/theory/goal.rst
     HWD--how-people-read:
-      locator: https://github.com/mekras/hwd/blob/master/src/pages/theory/how-people-read.rst
       fingerprint: 9ba6fbe0f5532b5b086567649e5d8db6ea9d544542d77994aeb5051415644198
+      locator: https://github.com/mekras/hwd/blob/master/src/pages/theory/how-people-read.rst

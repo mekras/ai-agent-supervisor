@@ -340,6 +340,511 @@ statements:
   temporal_status: null
   corroboration: null
   limitations: null
+- id: APMR-033
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  path: knowledge/data/apmr/pages/release-1.0.0/statements.yml
+  status: null
+  kind: fact
+  text: 'APM 1.0.0. Удаление ключа target: перенесено на версию 2.0.0 или более позднюю
+    и не состоится раньше 17 февраля 2027 года.'
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: &id001
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id002
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-034
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  path: knowledge/data/apmr/pages/release-1.0.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 1.0.0. В рабочей копии Git явная цель --target за пределами командного
+    набора развёртывается как личная и не попадает в apm.lock.yaml даже при --frozen
+    и в CI.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+- id: APMR-035
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  path: knowledge/data/apmr/pages/release-1.0.0/statements.yml
+  status: null
+  kind: fact
+  text: 'APM 1.0.0. При отсутствии targets: в рабочей копии Git APM определяет командный
+    набор по файлу блокировки и отслеживаемым каталогам сред.'
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+- id: APMR-036
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  path: knowledge/data/apmr/pages/release-1.0.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 1.0.0. APM поддерживает *.context.md и *.memory.md как справочные файлы
+    со ссылками из инструкций. Установка и компиляция больше не выдают предупреждение
+    о них.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+- id: APMR-037
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  path: knowledge/data/apmr/pages/release-1.0.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 1.0.0. Проверка apm audit --ci завершается ошибкой при расхождении хэшей
+    прежнего представления и реестра развёртывания в файле блокировки.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+- id: APMR-038
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  path: knowledge/data/apmr/pages/release-1.0.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 1.0.0. Проверка актуальности создаваемого APM содержимого AGENTS.md в
+    apm audit --ci и apm compile --check не распространяется на рукописный AGENTS.md.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+- id: APMR-039
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  path: knowledge/data/apmr/pages/release-1.0.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 1.0.0. Удалена цель agents для --target и apm config set target. Для каталога
+    .agents/skills/ предусмотрена цель agent-skills.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+- id: APMR-040
+  source_id: APMR
+  item_id: APMR--release-1.0.0
+  path: knowledge/data/apmr/pages/release-1.0.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 1.0.0. При обновлении и предварительном просмотре APM перечисляет изменения
+    состава навыков, агентов, инструкций, запросов, хуков и серверов MCP по каждой
+    обновляемой зависимости.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id001
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id002
+- id: APMR-030
+  source_id: APMR
+  item_id: APMR--release-0.42.0
+  path: knowledge/data/apmr/pages/release-0.42.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.42.0. Сценарии pre-update и pre-install запускаются только после одобрения
+    обновления.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: &id003
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id004
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-031
+  source_id: APMR
+  item_id: APMR--release-0.42.0
+  path: knowledge/data/apmr/pages/release-0.42.0/statements.yml
+  status: null
+  kind: fact
+  text: 'APM 0.42.0. При смене targets: исправлено удаление локальной зависимости
+    внутри каталога среды.'
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id003
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id004
+- id: APMR-032
+  source_id: APMR
+  item_id: APMR--release-0.42.0
+  path: knowledge/data/apmr/pages/release-0.42.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.42.0. Для apm outdated, apm deps list и apm update доступен версионированный
+    отчёт в формате JSON.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id003
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id004
+- id: APMR-027
+  source_id: APMR
+  item_id: APMR--release-0.41.0
+  path: knowledge/data/apmr/pages/release-0.41.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.41.0. Удаление поддержки *.context.md и *.memory.md отложено до появления
+    способа переноса с сохранением относительных ссылок.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: &id005
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id006
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-028
+  source_id: APMR
+  item_id: APMR--release-0.41.0
+  path: knowledge/data/apmr/pages/release-0.41.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.41.0. При установке сохраняется привязка пакета из реестра к версии
+    даже в отсутствие apm.lock.yaml.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id005
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id006
+- id: APMR-029
+  source_id: APMR
+  item_id: APMR--release-0.41.0
+  path: knowledge/data/apmr/pages/release-0.41.0/statements.yml
+  status: null
+  kind: fact
+  text: 'APM 0.41.0. В журнале 0.41.0 удаление ключа target: запланировали не раньше
+    0.43.0 и 17 февраля 2027 года.'
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id005
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id006
+- id: APMR-023
+  source_id: APMR
+  item_id: APMR--release-0.40.3
+  path: knowledge/data/apmr/pages/release-0.40.3/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.3. Предварительный просмотр apm update --dry-run больше не запускает
+    сценарии pre-update и pre-install.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: &id007
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id008
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-024
+  source_id: APMR
+  item_id: APMR--release-0.40.3
+  path: knowledge/data/apmr/pages/release-0.40.3/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.3. При одобрении хуков APM показывает все команды с маскировкой и
+    путь к файлу. В версиях до 0.40.2 включительно пользователь мог видеть только
+    первую команду.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id007
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id008
+- id: APMR-025
+  source_id: APMR
+  item_id: APMR--release-0.40.3
+  path: knowledge/data/apmr/pages/release-0.40.3/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.3. Разработчики сообщили, что в версиях 0.8.2–0.40.2 при настройке
+    прокси реестра с нестандартным портом его учётные данные могли попасть на стандартный
+    порт того же узла.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id007
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id008
+- id: APMR-026
+  source_id: APMR
+  item_id: APMR--release-0.40.3
+  path: knowledge/data/apmr/pages/release-0.40.3/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.3. В версии 0.40.3 файлы *.context.md и *.memory.md работают с предупреждением.
+    В журнале объявлен план прекратить поддержку в 0.41.0.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id007
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id008
+- id: APMR-021
+  source_id: APMR
+  item_id: APMR--release-0.40.2
+  path: knowledge/data/apmr/pages/release-0.40.2/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.2. Для вложенных навыков в репозиториях без apm.yml появилось поле
+    skill_paths в файле блокировки. Для аудита такой записи разработчики указывают
+    минимум 0.40.2.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: &id009
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id010
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-022
+  source_id: APMR
+  item_id: APMR--release-0.40.2
+  path: knowledge/data/apmr/pages/release-0.40.2/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.2. APM скрывает встроенные в адрес источника пакета учётные данные
+    при выводе в консоль.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id009
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id010
+- id: APMR-019
+  source_id: APMR
+  item_id: APMR--release-0.40.1
+  path: knowledge/data/apmr/pages/release-0.40.1/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.1. При несовместимости выбранного выпуска с диапазоном другой зависимости
+    установка может остановиться с указанием обеих цепочек. Часть конфликтов на одной
+    глубине по-прежнему разрешается по первому диапазону.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: &id011
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id012
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-020
+  source_id: APMR
+  item_id: APMR--release-0.40.1
+  path: knowledge/data/apmr/pages/release-0.40.1/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.1. При установке с --frozen одноимённый навык проекта сохраняет приоритет
+    над копией из зависимости.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id011
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id012
+- id: APMR-017
+  source_id: APMR
+  item_id: APMR--release-0.40.0
+  path: knowledge/data/apmr/pages/release-0.40.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.0. Команда apm list без аргументов показывает состав конфигурации
+    агентов. Для списка сценариев без исполнения служит apm run --list.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: &id013
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id014
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-018
+  source_id: APMR
+  item_id: APMR--release-0.40.0
+  path: knowledge/data/apmr/pages/release-0.40.0/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.40.0. При установке и обновлении APM удаляет каталоги __pycache__ из
+    развёрнутых навыков.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id013
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id014
+- id: APMR-015
+  source_id: APMR
+  item_id: APMR--release-0.39.4
+  path: knowledge/data/apmr/pages/release-0.39.4/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.39.4. Ссылки на соседний навык в том же каталоге среды ведут к развёрнутой
+    копии. Для обновления старых ссылок нужна повторная установка.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: &id015
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: &id016
+  - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
+    APM в окружении этого проекта не проверялось.
+- id: APMR-016
+  source_id: APMR
+  item_id: APMR--release-0.39.4
+  path: knowledge/data/apmr/pages/release-0.39.4/statements.yml
+  status: null
+  kind: fact
+  text: APM 0.39.4. После apm prune команда apm pack исключает зависимости, оставшиеся
+    только в составе зависимостей разработки.
+  artifact: normalized.local.md
+  checked_at: '2026-12-19'
+  processing_status: *id015
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations: *id016
 - id: APMR-008
   source_id: APMR
   item_id: APMR--release-0.39.3
@@ -363,7 +868,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: &id001
+  limitations: &id017
   - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
     APM в окружении этого проекта не проверялось.
 - id: APMR-009
@@ -388,7 +893,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: *id001
+  limitations: *id017
 - id: APMR-010
   source_id: APMR
   item_id: APMR--release-0.39.3
@@ -411,7 +916,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: *id001
+  limitations: *id017
 - id: APMR-011
   source_id: APMR
   item_id: APMR--release-0.39.3
@@ -433,7 +938,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: *id001
+  limitations: *id017
 - id: APMR-012
   source_id: APMR
   item_id: APMR--release-0.39.3
@@ -456,7 +961,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: *id001
+  limitations: *id017
 - id: APMR-013
   source_id: APMR
   item_id: APMR--release-0.39.3
@@ -479,7 +984,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: *id001
+  limitations: *id017
 - id: APMR-014
   source_id: APMR
   item_id: APMR--release-0.39.3
@@ -501,7 +1006,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: *id001
+  limitations: *id017
 - id: APMR-006
   source_id: APMR
   item_id: APMR--release-0.39.2
@@ -524,7 +1029,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: &id002
+  limitations: &id018
   - Сведения о поставленном выпуске подтверждены журналом по тегу. Само поведение
     APM в окружении этого проекта не проверялось.
 - id: APMR-007
@@ -549,7 +1054,7 @@ statements:
   confidence: high
   temporal_status: historical
   corroboration: single_source
-  limitations: *id002
+  limitations: *id018
 - id: APMR-005
   source_id: APMR
   item_id: APMR--release-0.39.1

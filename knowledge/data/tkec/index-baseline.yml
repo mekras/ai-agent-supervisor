@@ -1,7 +1,7 @@
 contract_version: 1
 source_id: TKEC
-checked_at: '2026-12-02T06:13:47.972393+00:00'
-reviewed_at: '2026-12-02T06:14:15.466090+00:00'
+checked_at: '2026-12-19T09:31:06.473867+00:00'
+reviewed_at: '2026-12-19T09:31:16.543330+00:00'
 units:
   TKEC--fact-proposer:
     fingerprint: 7e581c5ac258b3a722aa1198ceb94d84513c99c1ecf0a717c7aff7ba6c30d036
@@ -14,15 +14,15 @@ units:
 observation:
   scope: registered-unit-response-v1
   units:
-    TKEC--plugin-readme:
-      locator: https://github.com/microsoft/TokenEconomizer/blob/4a04fe4e1fb5a21d51c26b17598a1f2adbd46b91/plugin/README.md
-      fingerprint: 62a1300f758980bc2e7e0f30c68085a3fa4fc1e000690175ed7df2c331e974a4
-    TKEC--plugin-design:
-      locator: https://github.com/microsoft/TokenEconomizer/blob/4a04fe4e1fb5a21d51c26b17598a1f2adbd46b91/docs/PLUGIN.md
-      fingerprint: af00f7be65f00560c8819c17cc17b5ad2fd0c3fd60f77252be682c348108fdd5
-    TKEC--microskills-readme:
-      locator: https://github.com/microsoft/TokenEconomizer/blob/4a04fe4e1fb5a21d51c26b17598a1f2adbd46b91/tokeneconomizer/microskills/README.md
-      fingerprint: 2c93a859a678ec2c1951f577dc04a3328fd114d3c80c5817e73c961a7a020304
     TKEC--fact-proposer:
-      locator: https://github.com/microsoft/TokenEconomizer/blob/4a04fe4e1fb5a21d51c26b17598a1f2adbd46b91/tokeneconomizer/microskills/distiller.py
       fingerprint: b8c514ac4d1aa44a719b90586072be90e050569a5ad7b82f30fa36a1b1211c91
+      locator: https://github.com/microsoft/TokenEconomizer/blob/4a04fe4e1fb5a21d51c26b17598a1f2adbd46b91/tokeneconomizer/microskills/distiller.py
+    TKEC--microskills-readme:
+      fingerprint: 2c93a859a678ec2c1951f577dc04a3328fd114d3c80c5817e73c961a7a020304
+      locator: https://github.com/microsoft/TokenEconomizer/blob/4a04fe4e1fb5a21d51c26b17598a1f2adbd46b91/tokeneconomizer/microskills/README.md
+    TKEC--plugin-design:
+      fingerprint: af00f7be65f00560c8819c17cc17b5ad2fd0c3fd60f77252be682c348108fdd5
+      locator: https://github.com/microsoft/TokenEconomizer/blob/4a04fe4e1fb5a21d51c26b17598a1f2adbd46b91/docs/PLUGIN.md
+    TKEC--plugin-readme:
+      fingerprint: 62a1300f758980bc2e7e0f30c68085a3fa4fc1e000690175ed7df2c331e974a4
+      locator: https://github.com/microsoft/TokenEconomizer/blob/4a04fe4e1fb5a21d51c26b17598a1f2adbd46b91/plugin/README.md

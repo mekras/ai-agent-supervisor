@@ -50,7 +50,10 @@
       "kind": "requirements",
       "semantic_type": "канонические карточки требований с собственными статусами принятия",
       "authority": "canonical",
-      "paths": ["docs/requirements/**"],
+      "paths": [
+        "docs/requirements/**",
+        "Документация/Возможности/*/Требования/REQ-*.md"
+      ],
       "checks": ["ait-req-management", "ait-req-validation"]
     },
     {
@@ -278,9 +281,9 @@
   ],
   "edges": [
     {
-      "from": "personas", "to": "requirements", "relation": "informs",
-      "facets": ["structure"],
-      "rationale": "При переносе описания Ольги нужно проверить ссылку на него в REQ-0041.",
+      "from": "requirements", "to": "evaluation-protocol", "relation": "informs",
+      "facets": ["semantic", "structure"],
+      "rationale": "Сквозная проверка Hermes ссылается на REQ-0041 и учитывает его критерии сопровождения инструкций профиля.",
       "basis": false
     },
     {
@@ -484,7 +487,7 @@
       "from": "requirements",
       "to": "evaluation-materials",
       "relation": "constrains",
-      "facets": ["semantic", "interface", "quality"],
+      "facets": ["semantic", "interface", "quality", "structure"],
       "rationale": "Сценарии и ожидаемые результаты проверяются по утверждённым требованиям. Их наличие само по себе не утверждает новое требование.",
       "basis": true
     },
@@ -553,7 +556,7 @@
     {
       "from": "getting-started", "to": "evaluation-materials", "relation": "informs",
       "facets": ["structure"],
-      "rationale": "Сценарий читателя проверяет переходы из README к установке и начальной настройке личного помощника Hermes.",
+      "rationale": "Сценарий читателя проверяет переходы из README к установке и использованию коллекции в Hermes.",
       "basis": false
     },
     {

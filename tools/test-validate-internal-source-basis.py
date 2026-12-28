@@ -37,6 +37,16 @@ def main():
             assert run.returncode == expected, (basis, run.returncode, run.stdout, run.stderr)
 
         check(['docs/requirements/REQ-0001.md'], [], 0, source=False)
+        feature = Path('Документация/Возможности/Инструкции агентов')
+        card = feature / 'Требования/REQ-0002.md'
+        (root / card.parent).mkdir(parents=True)
+        (root / card).write_text('Критерий приёмки возможности.\n', encoding='utf-8')
+        check([card.as_posix()], [], 0, source=False)
+        check([(feature / 'Требования/REQ-0003.md').as_posix()], [], 1, source=False)
+        for other in (feature / card.name, card.with_name('README.md')):
+            (root / other).write_text('Справочная страница.\n', encoding='utf-8')
+            check([other.as_posix()], [], 1, source=False)
+        check([(feature / 'Требования/../Требования' / card.name).as_posix()], [], 1, source=False)
         check([], ['EXAMPLE-001'], 0)
         check(['docs/requirements/REQ-0001.md'], ['EXAMPLE-001'], 0)
         check([], [], 1, source=False)

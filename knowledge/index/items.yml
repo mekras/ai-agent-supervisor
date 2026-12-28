@@ -143,6 +143,62 @@ items:
   workflow_stage: indexed
   access: Публичная веб-страница; условия копирования проверяются перед публикацией
     фрагментов.
+- id: APMR--release-1.0.0
+  source_id: APMR
+  path: data/apmr/pages/release-1.0.0
+  title: APM v1.0.0
+  date_published: '2026-12-18'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.42.0
+  source_id: APMR
+  path: data/apmr/pages/release-0.42.0
+  title: APM v0.42.0
+  date_published: '2026-12-15'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.41.0
+  source_id: APMR
+  path: data/apmr/pages/release-0.41.0
+  title: APM v0.41.0
+  date_published: '2026-12-15'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.40.3
+  source_id: APMR
+  path: data/apmr/pages/release-0.40.3
+  title: APM v0.40.3
+  date_published: '2026-12-14'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.40.2
+  source_id: APMR
+  path: data/apmr/pages/release-0.40.2
+  title: APM v0.40.2
+  date_published: '2026-12-13'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.40.1
+  source_id: APMR
+  path: data/apmr/pages/release-0.40.1
+  title: APM v0.40.1
+  date_published: '2026-12-10'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.40.0
+  source_id: APMR
+  path: data/apmr/pages/release-0.40.0
+  title: APM v0.40.0
+  date_published: '2026-12-08'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
+- id: APMR--release-0.39.4
+  source_id: APMR
+  path: data/apmr/pages/release-0.39.4
+  title: APM v0.39.4
+  date_published: '2026-12-02'
+  workflow_stage: verification_assessed
+  access: Публичный источник GitHub.
 - id: APMR--release-0.39.3
   source_id: APMR
   path: data/apmr/pages/release-0.39.3

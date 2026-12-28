@@ -1,7 +1,7 @@
 contract_version: 1
 source_id: ARXC
-checked_at: '2026-12-02T06:13:47.972393+00:00'
-reviewed_at: '2026-12-02T06:14:15.466090+00:00'
+checked_at: '2026-12-19T09:31:06.473867+00:00'
+reviewed_at: '2026-12-19T09:31:16.543330+00:00'
 units:
   ARXC--2601.20404v2:
     fingerprint: 5a047cc6af23cb057b175f2edb9267e0947b2d3deb42e00fce470097c16d37f1
@@ -19,11 +19,11 @@ observation:
   scope: selected-arxiv-versions-pdf-v1
   units:
     ARXC--2601.20404v2:
-      locator: https://arxiv.org/abs/2601.20404v2
       fingerprint: 8aaa07614b61ae47cc340289340263ec9f68a5cd9c34f7d730b11d7c38b49fea
+      locator: https://arxiv.org/abs/2601.20404v2
     ARXC--2602.11988v2:
-      locator: https://arxiv.org/abs/2602.11988v2
       fingerprint: efa31841f8ada102cc488e080209762957d78ff1a22bd6d4cd73b6bb565b6bec
+      locator: https://arxiv.org/abs/2602.11988v2
     ARXC--2607.27250v1:
-      locator: https://arxiv.org/abs/2607.27250v1
       fingerprint: fcf153dbd49b7faea48e9c0a83697942b1e5ecde89524421cf3b7a963fa57967
+      locator: https://arxiv.org/abs/2607.27250v1
