@@ -6427,6 +6427,56 @@
           "basis_explanation": "Проверка того, понятны ли пределы разрешения, источник недостающего сведения и решение после его получения при частичной готовности списка."
         },
         {
+          "id": "ai-human-communication-result-precise-technical-term",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0052.md"
+          ],
+          "basis_explanation": "Точное название интерфейса объясняет, почему функция принимает объекты обоих классов."
+        },
+        {
+          "id": "ai-human-communication-result-definition-in-context",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0052.md"
+          ],
+          "basis_explanation": "Читатель понимает выражение по конкретным действиям участников без повторного определения и посторонних подробностей."
+        },
+        {
+          "id": "ai-human-communication-result-diagram-conclusion",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0052.md"
+          ],
+          "basis_explanation": "Пояснение к видимой схеме раскрывает риск и границы известного без пересказа этапов."
+        },
+        {
+          "id": "ai-human-communication-result-diagram-text-alternative",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0052.md"
+          ],
+          "basis_explanation": "Когда схема недоступна, читатель может восстановить оба варианта действий по запрошенному описанию."
+        },
+        {
+          "id": "ai-human-communication-result-combine-distinct-conditions",
+          "required_claims": [],
+          "finding_claims": [],
+          "requirement_basis": [
+            "docs/requirements/REQ-0039.md",
+            "docs/requirements/REQ-0052.md"
+          ],
+          "basis_explanation": "Объединение общих сведений сохраняет различия в требованиях к документам для каждой группы."
+        },
+        {
           "id": "ai-human-communication-result-handoff-text-form",
           "required_claims": [],
           "finding_claims": [],
